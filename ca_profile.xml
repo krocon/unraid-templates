@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <CommunityApplications>
   <Profile>
-    Hi, I'm Marc Kronberg, an independent software developer from Germany. I build open-source tools, run Unraid at home and share the apps I made for my own server.
+    Hi, I'm Marc Kronberg, an independent software developer from Germany. I build open-source tools, run Unraid at home and share the apps I made for my own server. Unraid® is a trademark of Lime Technology, Inc. Not affiliated.
   </Profile>
   <Icon>https://raw.githubusercontent.com/krocon/unraid-templates/main/icon.png</Icon>
   <WebPage>https://krocon.de</WebPage>

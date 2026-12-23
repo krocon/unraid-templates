@@ -2,6 +2,8 @@
 
 Docker templates for [Unraid](https://unraid.net) and its Community Apps.
 
+Unraid® is a registered trademark of Lime Technology, Inc. This application is not affiliated with, endorsed, or sponsored by Lime Technology, Inc.
+
 | App | Template | What it is |
 |---|---|---|
 | [Comic Commander](https://github.com/krocon/comic-commander-tauri) | [`templates/comic-commander.xml`](templates/comic-commander.xml) | Comic browser and reader (CBZ, CBR, CB7, CBT, PDF) in the browser: cover thumbnails, bookshelf, built-in reader; the library is mapped read-only |
