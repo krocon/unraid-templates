@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<!-- Files and Folders for Unraid. Installing and all fields: https://github.com/krocon/files-and-folders-tauri/blob/main/docs/unraid.md -->
+<Container version="2">
+  <Name>files-and-folders</Name>
+  <Repository>ghcr.io/krocon/files-and-folders:latest</Repository>
+  <Registry>https://ghcr.io/krocon/files-and-folders</Registry>
+  <Network>bridge</Network>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Icon>https://raw.githubusercontent.com/krocon/unraid-templates/main/images/files-and-folders/icon.png</Icon>
+  <!-- the port in the entry is the port of the container, Unraid puts the mapped one in -->
+  <WebUI>http://[IP]:[PORT:8080]</WebUI>
+  <Overview>Files and Folders is a dual-pane file manager for the shares of your server, in any browser on your network. Copy, move, rename and delete with progress, pause and conflict questions – jobs go on when you close the browser. Multi-rename with preview, search, duplicates, disk usage, compare and synchronise folders, archives as folders, viewer and image overview. Made for Unraid: the system share is locked, single disks and pools are hidden (so nothing is copied between a disk and a user share by accident), further folders can be locked, deleted files go to a .Recycle.Bin in their share, and new files belong to nobody:users. A password is required: whoever knows it can change every file in your shares.</Overview>
+  <Requires>A long password. Do not open the port to the internet; from outside use a VPN or a reverse proxy with HTTPS.</Requires>
+  <Support>https://github.com/krocon/files-and-folders-tauri/issues</Support>
+  <Project>https://github.com/krocon/files-and-folders-tauri</Project>
+  <TemplateURL>https://raw.githubusercontent.com/krocon/unraid-templates/main/templates/files-and-folders.xml</TemplateURL>
+  <ReadMe>https://raw.githubusercontent.com/krocon/files-and-folders-tauri/main/docs/unraid.md</ReadMe>
+  <Category>Tools:Utilities Productivity:</Category>
+  <ExtraSearchTerms>file manager commander dual pane two panels copy move rename duplicates disk usage explorer</ExtraSearchTerms>
+  <License>MIT</License>
+  <Screenshot>https://raw.githubusercontent.com/krocon/unraid-templates/main/images/files-and-folders/panels.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/krocon/unraid-templates/main/images/files-and-folders/trash.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/krocon/unraid-templates/main/images/files-and-folders/images.png</Screenshot>
+
+  <Config Name="WebUI" Target="8080" Default="8090" Mode="tcp" Description="Port of the web interface." Type="Port" Display="always" Required="true" Mask="false"/>
+  <Config Name="Password" Target="FNF_PASSWORD" Default="" Mode="" Description="Required, the server does not start without it. The browser asks for it (any user name). Whoever knows it can change and delete every file in your shares: use a long one of its own." Type="Variable" Display="always" Required="true" Mask="true"/>
+  <Config Name="Shares" Target="/data/mnt" Default="/mnt" Mode="rw,slave" Description="The shares of the server. Keep /mnt and the access mode Read/Write - Slave (so that disks you plug in later show up)." Type="Path" Display="always" Required="true" Mask="false">/mnt</Config>
+  <Config Name="Appdata" Target="/config" Default="/mnt/user/appdata/files-and-folders" Mode="rw" Description="Settings, colour schemes and the cache of thumbnails. The app itself never shows this folder." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/files-and-folders</Config>
+  <Config Name="Excluded folders" Target="FNF_EXCLUDE" Default="" Mode="" Description="Optional. Further folders the app never shows and never touches, separated by commas, e.g. /mnt/user/Backup, /mnt/user/Private. /mnt/user/system (docker.img, libvirt.img) is always locked unless you unlock it below." Type="Variable" Display="always" Required="false" Mask="false"/>
+  <Config Name="Unlock folders" Target="FNF_SHOW" Default="" Mode="" Description="Optional. Unlocks a folder that is locked by default: /mnt/user/system. Changing files there while Docker or VMs run can destroy them." Type="Variable" Display="advanced" Required="false" Mask="false"/>
+  <Config Name="Show disks and pools" Target="FNF_SHOW_DISKS" Default="no" Mode="" Description="yes = also show the single disks and pools (/mnt/disk1, /mnt/cache). Copying between a disk and a user share stays refused: on Unraid that can destroy files." Type="Variable" Display="advanced" Required="false" Mask="false">no</Config>
+  <Config Name="Allowed host names" Target="FNF_ALLOWED_HOSTS" Default="" Mode="" Description="Only for a reverse proxy or a name with dots: the names the server answers to, separated by commas, e.g. files.example.com,tower.fritz.box. Addresses, names without a dot and *.local always work." Type="Variable" Display="advanced" Required="false" Mask="false"/>
+  <Config Name="Root rights" Target="FNF_ROOT" Default="yes" Mode="" Description="yes = the app can work with files of every owner. no = only with what the user below (PUID/PGID) may read and write." Type="Variable" Display="advanced" Required="false" Mask="false">yes</Config>
+  <Config Name="PUID" Target="PUID" Default="99" Mode="" Description="User new files belong to (99 = nobody)." Type="Variable" Display="advanced" Required="false" Mask="false">99</Config>
+  <Config Name="PGID" Target="PGID" Default="100" Mode="" Description="Group new files belong to (100 = users)." Type="Variable" Display="advanced" Required="false" Mask="false">100</Config>
+  <Config Name="UMASK" Target="UMASK" Default="000" Mode="" Description="Permissions of new files; 000 = everybody can change them over SMB, as usual on Unraid." Type="Variable" Display="advanced" Required="false" Mask="false">000</Config>
+</Container>

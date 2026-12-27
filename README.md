@@ -7,12 +7,17 @@ Unraid® is a registered trademark of Lime Technology, Inc. This application is 
 | App | Template | What it is |
 |---|---|---|
 | [Comic Commander](https://github.com/krocon/comic-commander-tauri) | [`templates/comic-commander.xml`](templates/comic-commander.xml) | Comic browser and reader (CBZ, CBR, CB7, CBT, PDF) in the browser: cover thumbnails, bookshelf, built-in reader; the library is mapped read-only |
+| [Files and Folders](https://github.com/krocon/files-and-folders-tauri) | [`templates/files-and-folders.xml`](templates/files-and-folders.xml) | Dual-pane file manager for the shares of the server, in the browser: copy, move, rename, search, duplicates, disk usage; the system share is locked, deleted files go to a `.Recycle.Bin`, a password is required |
 
-**Installing:** step by step in the [Unraid guide](https://github.com/krocon/comic-commander-tauri/blob/main/docs/unraid.md)
-([Deutsch](https://github.com/krocon/comic-commander-tauri/blob/main/docs/unraid-de.md)).
+**Installing:** step by step in the Unraid guide of each app –
+Comic Commander ([English](https://github.com/krocon/comic-commander-tauri/blob/main/docs/unraid.md),
+[Deutsch](https://github.com/krocon/comic-commander-tauri/blob/main/docs/unraid-de.md)),
+Files and Folders ([English](https://github.com/krocon/files-and-folders-tauri/blob/main/docs/unraid.md),
+[Deutsch](https://github.com/krocon/files-and-folders-tauri/blob/main/docs/de/unraid.md)).
 
-**Support:** questions and bugs go to the
-[issues of Comic Commander](https://github.com/krocon/comic-commander-tauri/issues).
+**Support:** questions and bugs go to the issues of the app:
+[Comic Commander](https://github.com/krocon/comic-commander-tauri/issues),
+[Files and Folders](https://github.com/krocon/files-and-folders-tauri/issues).
 
 ## Layout
 
@@ -28,6 +33,8 @@ under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). English transla
 Proofreading: Alex Gryson, Amireeti, CalimeroTeknik, Craig Maloney, GunChleoc, Irina, Jihoon Kim, Luke Bertot, Rémi
 Rampin, sn0wmonster, Willem Sonke. Scenario contributions: Craig Maloney, Juan José Segura. Changes: the pages are shown
 scaled down inside the interface of Comic Commander. The author does not endorse this project.
+
+The pictures in the screenshots under `images/files-and-folders/` were drawn by a script, the file names are invented.
 
 ## License
 
