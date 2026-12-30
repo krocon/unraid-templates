@@ -8,16 +8,20 @@ Unraid® is a registered trademark of Lime Technology, Inc. This application is 
 |---|---|---|
 | [Comic Commander](https://github.com/krocon/comic-commander-tauri) | [`templates/comic-commander.xml`](templates/comic-commander.xml) | Comic browser and reader (CBZ, CBR, CB7, CBT, PDF) in the browser: cover thumbnails, bookshelf, built-in reader; the library is mapped read-only |
 | [Files and Folders](https://github.com/krocon/files-and-folders-tauri) | [`templates/files-and-folders.xml`](templates/files-and-folders.xml) | Dual-pane file manager for the shares of the server, in the browser: copy, move, rename, search, duplicates, disk usage; the system share is locked, deleted files go to a `.Recycle.Bin`, a password is required |
+| [Photo Commander](https://github.com/krocon/photo-commander) | [`templates/photo-commander.xml`](templates/photo-commander.xml) | Photo viewer (JPEG, HEIC, PNG, TIFF, WebP, JPEG XL, PSD, camera RAW) in the browser: folder tree, thumbnails or justified rows, zoom, EXIF data; the photos are mapped read-only |
 
 **Installing:** step by step in the Unraid guide of each app –
 Comic Commander ([English](https://github.com/krocon/comic-commander-tauri/blob/main/docs/unraid.md),
 [Deutsch](https://github.com/krocon/comic-commander-tauri/blob/main/docs/unraid-de.md)),
 Files and Folders ([English](https://github.com/krocon/files-and-folders-tauri/blob/main/docs/unraid.md),
-[Deutsch](https://github.com/krocon/files-and-folders-tauri/blob/main/docs/de/unraid.md)).
+[Deutsch](https://github.com/krocon/files-and-folders-tauri/blob/main/docs/de/unraid.md)),
+Photo Commander ([English](https://github.com/krocon/photo-commander/blob/main/docs/unraid.md),
+[Deutsch](https://github.com/krocon/photo-commander/blob/main/docs/unraid-de.md)).
 
 **Support:** questions and bugs go to the issues of the app:
 [Comic Commander](https://github.com/krocon/comic-commander-tauri/issues),
-[Files and Folders](https://github.com/krocon/files-and-folders-tauri/issues).
+[Files and Folders](https://github.com/krocon/files-and-folders-tauri/issues),
+[Photo Commander](https://github.com/krocon/photo-commander/issues).
 
 ## Layout
 
@@ -35,6 +39,8 @@ Rampin, sn0wmonster, Willem Sonke. Scenario contributions: Craig Maloney, Juan J
 scaled down inside the interface of Comic Commander. The author does not endorse this project.
 
 The pictures in the screenshots under `images/files-and-folders/` were drawn by a script, the file names are invented.
+The photos in the screenshots under `images/photo-commander/` were rendered by a script, too; places, camera and lenses are
+invented.
 
 ## License
 
